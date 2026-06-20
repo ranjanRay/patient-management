@@ -1,0 +1,12 @@
+### PUT request to update an existing patient
+PUT localhost:4000/patients/123e4567-e89b-12d3-a456-426614174001
+Content-Type: application/json
+
+{
+  "name": "John Doe updated updated",
+  "email": "test-4@example.com",
+  "address": "123 main street",
+  "dateOfBirth": "1993-09-01"
+}
+
+###
